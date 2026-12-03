@@ -1,0 +1,87 @@
+.page-header {
+  border-bottom: 1px solid var(--accent-subtle-color);
+}
+
+.container-header {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: block;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-right: 76px;
+}
+
+.header-logo {
+  color: var(--contrast-high-color);
+}
+
+.logo-part {
+  color: var(--brand-default-color);
+}
+
+.nav-list {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.contacts-list {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav-link {
+  display: block;
+  padding: 24px 0;
+  font-weight: 500;
+  color: var(--contrast-high-color);
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.header-contacts {
+  font-style: normal;
+  margin-left: auto;
+}
+
+.contacts-link {
+  color: var(--text-primary-color);
+  display: block;
+  padding: 24px 0;
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.contacts-link:hover,
+.contacts-link:focus {
+  color: var(--brand-pressed-color);
+}
+
+.nav-link.active {
+  position: relative;
+  color: var(--brand-pressed-color);
+}
+
+.nav-link.active::after {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  content: "";
+  border-radius: 2px;
+  width: 100%;
+  height: 4px;
+  background-color: var(--brand-pressed-color);
+  margin-top: 19px;
+}

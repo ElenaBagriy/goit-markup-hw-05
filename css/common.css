@@ -1,0 +1,82 @@
+:root {
+  --brand-default-color: #4d5ae5;
+  --brand-pressed-color: #404bbf;
+  --text-primary-color: #434455;
+  --text-secondary-color: #8e8f99;
+  --contrast-high-color: #2e2f42;
+  --surface-primary-color: #ffffff;
+  --surface-default-color: #f4f4fd;
+  --surface-hero-color: #2e2f42;
+  --surface-modal-color: #fcfcfc;
+  --overlay-modal-color: #2e2f42;
+  --accent-subtle-color: #e7e9fc;
+  --success-color: #31d0aa;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--text-primary-color);
+  color: #434455;
+  background-color: var(--surface-primary-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-left: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1158px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section {
+  padding: 120px 0;
+}
+
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
+}

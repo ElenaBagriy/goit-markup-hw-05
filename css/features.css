@@ -1,0 +1,28 @@
+.features-list {
+  display: flex;
+  gap: 24px;
+}
+
+.features-item {
+  flex-basis: calc((100% - 72px) / 4);
+}
+
+.features-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--text-secondary-color);
+  border-radius: 4px;
+  height: 112px;
+  background-color: var(--surface-default-color);
+}
+
+.features-item-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--contrast-high-color);
+  margin-bottom: 8px;
+  margin-top: 8px;
+}
